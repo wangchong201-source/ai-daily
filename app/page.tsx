@@ -1,7 +1,6 @@
-import Link from "next/link";
 import { IssueHero } from "@/components/IssueHero";
 import { NewsCard } from "@/components/NewsCard";
-import { formatIssueDate, getIssue } from "@/lib/data";
+import { getIssue } from "@/lib/data";
 import {
   categoryLabels,
   type NewsCategory,
@@ -65,15 +64,6 @@ export default async function Home() {
           );
         })}
       </div>
-
-      <section className="archive-cta">
-        <div>
-          <p className="eyebrow">KEEP THE CONTEXT</p>
-          <h2>热点会过去，脉络会留下。</h2>
-          <p>{formatIssueDate(issue.date)} 的完整记录已进入日报归档。</p>
-        </div>
-        <Link href="/archive">查看历史日报 <span>→</span></Link>
-      </section>
     </main>
   );
 }

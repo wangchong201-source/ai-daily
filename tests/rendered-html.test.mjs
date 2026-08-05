@@ -38,6 +38,12 @@ test("server-renders the finished AI Daily homepage", async () => {
   assert.match(html, /<summary>日期<\/summary>/);
   assert.match(html, /href="\/daily\/2026-08-05"/);
   assert.doesNotMatch(html, /规则筛选|Agent 主题匹配/);
+  assert.match(html, /★/);
+  assert.match(html, /3\.9万/);
+  assert.doesNotMatch(
+    html,
+    /\+2 \/ 24h|指标待首次同步|>92<|查看历史日报|保留原始标题与简介|来源可追溯|规则自动审核/,
+  );
   assert.match(html, /href="\/archive"/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/i);
 });
