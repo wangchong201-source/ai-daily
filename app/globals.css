@@ -586,6 +586,12 @@ main {
   font-size: 13px;
 }
 
+@media (min-width: 681px) {
+  .card-grid .card-footer {
+    min-height: 65px;
+  }
+}
+
 @media (max-width: 960px) {
   .hero-heading,
   .digest-intro {
