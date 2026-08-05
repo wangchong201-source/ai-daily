@@ -1,6 +1,6 @@
 {
   "date": "2026-08-05",
-  "generatedAt": "2026-08-05T02:27:16.255Z",
+  "generatedAt": "2026-08-05T02:52:14.979Z",
   "items": [
     {
       "id": "642743ad9061795a",
@@ -30,64 +30,20 @@
         "rag"
       ],
       "publishedAt": "2026-08-05T01:04:40Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
-        "stars": 38894,
-        "starDelta24h": 0,
+        "stars": 38896,
+        "starDelta24h": 2,
         "forks": 6551
       },
       "isWatchlist": true,
       "isNew": false,
       "category": "agent-tech",
-      "score": 91,
+      "score": 92,
       "signals": [
         "重点关注项目",
-        "Agent 主题匹配"
-      ]
-    },
-    {
-      "id": "97dcab4759c83fdb",
-      "title": "langgenius/dify",
-      "descriptionOriginal": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "url": "https://github.com/langgenius/dify",
-      "source": "GitHub · langgenius",
-      "sourceType": "github",
-      "topics": [
-        "agent",
-        "agentic-ai",
-        "agentic-framework",
-        "agentic-workflow",
-        "ai",
-        "automation",
-        "claude",
-        "genai",
-        "gpt",
-        "llm",
-        "low-code",
-        "mcp",
-        "nextjs",
-        "no-code",
-        "openai",
-        "orchestration",
-        "python",
-        "rag",
-        "skills",
-        "workflow"
-      ],
-      "publishedAt": "2026-08-05T02:22:31Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
-      "language": "en",
-      "metrics": {
-        "stars": 151355,
-        "starDelta24h": 0,
-        "forks": 23889
-      },
-      "isWatchlist": false,
-      "isNew": false,
-      "category": "agent-tech",
-      "score": 87,
-      "signals": [
+        "24h Star 增长",
         "Agent 主题匹配"
       ]
     },
@@ -121,74 +77,65 @@
         "typescript"
       ],
       "publishedAt": "2026-08-05T01:39:29Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
-        "stars": 143435,
+        "stars": 143436,
+        "starDelta24h": 1,
+        "forks": 23890
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 87,
+      "signals": [
+        "24h Star 增长",
+        "Agent 主题匹配"
+      ]
+    },
+    {
+      "id": "97dcab4759c83fdb",
+      "title": "langgenius/dify",
+      "descriptionOriginal": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "url": "https://github.com/langgenius/dify",
+      "source": "GitHub · langgenius",
+      "sourceType": "github",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "automation",
+        "claude",
+        "genai",
+        "gpt",
+        "llm",
+        "low-code",
+        "mcp",
+        "nextjs",
+        "no-code",
+        "openai",
+        "orchestration",
+        "python",
+        "rag",
+        "skills",
+        "workflow"
+      ],
+      "publishedAt": "2026-08-05T02:51:35Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
+      "language": "en",
+      "metrics": {
+        "stars": 151355,
         "starDelta24h": 0,
         "forks": 23889
       },
       "isWatchlist": false,
       "isNew": false,
       "category": "agent-tech",
-      "score": 86,
+      "score": 87,
       "signals": [
         "Agent 主题匹配"
-      ]
-    },
-    {
-      "id": "e7f1aab302e1f037",
-      "title": "run-llama/llama_index",
-      "descriptionOriginal": "LlamaIndex is the leading document agent and OCR platform",
-      "url": "https://github.com/run-llama/llama_index",
-      "source": "GitHub · run-llama",
-      "sourceType": "github",
-      "topics": [
-        "agents",
-        "application",
-        "data",
-        "fine-tuning",
-        "framework",
-        "llamaindex",
-        "llm",
-        "multi-agents",
-        "rag",
-        "vector-database"
-      ],
-      "publishedAt": "2026-08-04T16:33:38Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
-      "language": "en",
-      "metrics": {
-        "stars": 51378,
-        "starDelta24h": 0,
-        "forks": 7874
-      },
-      "isWatchlist": true,
-      "isNew": false,
-      "category": "agent-tech",
-      "score": 86,
-      "signals": [
-        "重点关注项目",
-        "Agent 主题匹配"
-      ]
-    },
-    {
-      "id": "c99ec862b4e71599",
-      "title": "Third-party cyber evaluations involving OpenAI models",
-      "descriptionOriginal": "OpenAI explains recent third-party cybersecurity evaluation incidents and outlines new safeguards to strengthen AI model testing and evaluation.",
-      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
-      "source": "OpenAI 官方",
-      "sourceType": "official",
-      "topics": [],
-      "publishedAt": "2026-08-04T19:00:00.000Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
-      "language": "en",
-      "isWatchlist": true,
-      "category": "official",
-      "score": 56,
-      "signals": [
-        "官方来源",
-        "重点关注项目"
       ]
     },
     {
@@ -221,18 +168,108 @@
         "workflow-automation"
       ],
       "publishedAt": "2026-08-05T02:18:46Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
-        "stars": 46623,
-        "starDelta24h": 0,
+        "stars": 46626,
+        "starDelta24h": 3,
         "forks": 8251
       },
       "isWatchlist": false,
       "isNew": false,
       "category": "agent-tech",
+      "score": 86,
+      "signals": [
+        "24h Star 增长",
+        "Agent 主题匹配"
+      ]
+    },
+    {
+      "id": "c99ec862b4e71599",
+      "title": "Third-party cyber evaluations involving OpenAI models",
+      "descriptionOriginal": "OpenAI explains recent third-party cybersecurity evaluation incidents and outlines new safeguards to strengthen AI model testing and evaluation.",
+      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
+      "source": "OpenAI 官方",
+      "sourceType": "official",
+      "topics": [],
+      "publishedAt": "2026-08-04T19:00:00.000Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
+      "language": "en",
+      "isWatchlist": true,
+      "category": "official",
+      "score": 56,
+      "signals": [
+        "官方来源",
+        "重点关注项目"
+      ]
+    },
+    {
+      "id": "e7f1aab302e1f037",
+      "title": "run-llama/llama_index",
+      "descriptionOriginal": "LlamaIndex is the leading document agent and OCR platform",
+      "url": "https://github.com/run-llama/llama_index",
+      "source": "GitHub · run-llama",
+      "sourceType": "github",
+      "topics": [
+        "agents",
+        "application",
+        "data",
+        "fine-tuning",
+        "framework",
+        "llamaindex",
+        "llm",
+        "multi-agents",
+        "rag",
+        "vector-database"
+      ],
+      "publishedAt": "2026-08-04T16:33:38Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
+      "language": "en",
+      "metrics": {
+        "stars": 51378,
+        "starDelta24h": 0,
+        "forks": 7874
+      },
+      "isWatchlist": true,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 86,
+      "signals": [
+        "重点关注项目",
+        "Agent 主题匹配"
+      ]
+    },
+    {
+      "id": "82fcf33f253d184e",
+      "title": "openai/openai-agents-python",
+      "descriptionOriginal": "A lightweight, powerful framework for multi-agent workflows",
+      "url": "https://github.com/openai/openai-agents-python",
+      "source": "GitHub · openai",
+      "sourceType": "github",
+      "topics": [
+        "agents",
+        "ai",
+        "framework",
+        "harness",
+        "llm",
+        "openai",
+        "python"
+      ],
+      "publishedAt": "2026-08-05T02:36:27Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
+      "language": "en",
+      "metrics": {
+        "stars": 28387,
+        "starDelta24h": 3,
+        "forks": 4442
+      },
+      "isWatchlist": true,
+      "isNew": false,
+      "category": "agent-tech",
       "score": 85,
       "signals": [
+        "重点关注项目",
+        "24h Star 增长",
         "Agent 主题匹配"
       ]
     },
@@ -262,7 +299,7 @@
         "vector-database"
       ],
       "publishedAt": "2026-08-04T23:51:06Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
         "stars": 64342,
@@ -274,39 +311,6 @@
       "category": "agent-tech",
       "score": 83,
       "signals": [
-        "Agent 主题匹配"
-      ]
-    },
-    {
-      "id": "82fcf33f253d184e",
-      "title": "openai/openai-agents-python",
-      "descriptionOriginal": "A lightweight, powerful framework for multi-agent workflows",
-      "url": "https://github.com/openai/openai-agents-python",
-      "source": "GitHub · openai",
-      "sourceType": "github",
-      "topics": [
-        "agents",
-        "ai",
-        "framework",
-        "harness",
-        "llm",
-        "openai",
-        "python"
-      ],
-      "publishedAt": "2026-08-05T02:17:28Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
-      "language": "en",
-      "metrics": {
-        "stars": 28384,
-        "starDelta24h": 0,
-        "forks": 4442
-      },
-      "isWatchlist": true,
-      "isNew": false,
-      "category": "agent-tech",
-      "score": 83,
-      "signals": [
-        "重点关注项目",
         "Agent 主题匹配"
       ]
     },
@@ -327,19 +331,106 @@
         "python"
       ],
       "publishedAt": "2026-08-05T00:49:19Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
-        "stars": 107888,
-        "starDelta24h": 0,
+        "stars": 107889,
+        "starDelta24h": 1,
         "forks": 11852
       },
       "isWatchlist": true,
       "isNew": false,
       "category": "agent-tech",
-      "score": 81,
+      "score": 82,
       "signals": [
         "重点关注项目",
+        "24h Star 增长",
+        "Agent 主题匹配"
+      ]
+    },
+    {
+      "id": "668711a6e1072822",
+      "title": "headroomlabs-ai/headroom",
+      "descriptionOriginal": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "source": "GitHub · headroomlabs-ai",
+      "sourceType": "github",
+      "topics": [
+        "agent",
+        "ai",
+        "anthropic",
+        "claude-code",
+        "compression",
+        "context-engineering",
+        "context-window",
+        "cursor",
+        "fastapi",
+        "langchain",
+        "llm",
+        "mcp",
+        "openai",
+        "prompt-engineering",
+        "proxy",
+        "python",
+        "rag",
+        "token-optimization",
+        "tokens",
+        "typescript"
+      ],
+      "publishedAt": "2026-08-05T02:51:03Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
+      "language": "en",
+      "metrics": {
+        "stars": 64795,
+        "starDelta24h": 5,
+        "forks": 4925
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 82,
+      "signals": [
+        "24h Star 增长",
+        "Agent 主题匹配"
+      ]
+    },
+    {
+      "id": "5ff4bf30ae94874f",
+      "title": "infiniflow/ragflow",
+      "descriptionOriginal": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
+      "url": "https://github.com/infiniflow/ragflow",
+      "source": "GitHub · infiniflow",
+      "sourceType": "github",
+      "topics": [
+        "agent-harness",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai",
+        "ai-agents",
+        "context-engine",
+        "context-engineering",
+        "context-management",
+        "harness-engineering",
+        "knowledge-compilation",
+        "llm-apps",
+        "rag",
+        "retrieval-augmented-generation"
+      ],
+      "publishedAt": "2026-08-05T02:28:46Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
+      "language": "en",
+      "metrics": {
+        "stars": 86838,
+        "starDelta24h": 5,
+        "forks": 10193
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 82,
+      "signals": [
+        "24h Star 增长",
         "Agent 主题匹配"
       ]
     },
@@ -373,7 +464,7 @@
         "skills"
       ],
       "publishedAt": "2026-08-04T22:37:12Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
         "stars": 10448,
@@ -417,8 +508,8 @@
         "strands-agents",
         "typescript"
       ],
-      "publishedAt": "2026-08-05T02:07:07Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "publishedAt": "2026-08-05T02:40:02Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
         "stars": 6796,
@@ -429,45 +520,6 @@
       "isNew": false,
       "category": "agent-tech",
       "score": 81,
-      "signals": [
-        "Agent 主题匹配"
-      ]
-    },
-    {
-      "id": "5ff4bf30ae94874f",
-      "title": "infiniflow/ragflow",
-      "descriptionOriginal": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
-      "url": "https://github.com/infiniflow/ragflow",
-      "source": "GitHub · infiniflow",
-      "sourceType": "github",
-      "topics": [
-        "agent-harness",
-        "agentic-ai",
-        "agentic-retrieval",
-        "agentic-search",
-        "ai",
-        "ai-agents",
-        "context-engine",
-        "context-engineering",
-        "context-management",
-        "harness-engineering",
-        "knowledge-compilation",
-        "llm-apps",
-        "rag",
-        "retrieval-augmented-generation"
-      ],
-      "publishedAt": "2026-08-05T02:17:50Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
-      "language": "en",
-      "metrics": {
-        "stars": 86833,
-        "starDelta24h": 0,
-        "forks": 10192
-      },
-      "isWatchlist": false,
-      "isNew": false,
-      "category": "agent-tech",
-      "score": 80,
       "signals": [
         "Agent 主题匹配"
       ]
@@ -487,108 +539,51 @@
         "llms"
       ],
       "publishedAt": "2026-08-04T19:32:26Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
-        "stars": 56627,
-        "starDelta24h": 0,
+        "stars": 56629,
+        "starDelta24h": 2,
         "forks": 8067
       },
       "isWatchlist": true,
       "isNew": false,
       "category": "agent-tech",
-      "score": 79,
+      "score": 80,
       "signals": [
         "重点关注项目",
+        "24h Star 增长",
         "Agent 主题匹配"
       ]
     },
     {
-      "id": "668711a6e1072822",
-      "title": "headroomlabs-ai/headroom",
-      "descriptionOriginal": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "url": "https://github.com/headroomlabs-ai/headroom",
-      "source": "GitHub · headroomlabs-ai",
+      "id": "fae31da6c227cfde",
+      "title": "Shubhamsaboo/awesome-llm-apps",
+      "descriptionOriginal": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "source": "GitHub · Shubhamsaboo",
       "sourceType": "github",
       "topics": [
-        "agent",
-        "ai",
-        "anthropic",
-        "claude-code",
-        "compression",
-        "context-engineering",
-        "context-window",
-        "cursor",
-        "fastapi",
-        "langchain",
-        "llm",
-        "mcp",
-        "openai",
-        "prompt-engineering",
-        "proxy",
+        "agents",
+        "llms",
         "python",
-        "rag",
-        "token-optimization",
-        "tokens",
-        "typescript"
+        "rag"
       ],
-      "publishedAt": "2026-08-05T02:26:00Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "publishedAt": "2026-08-03T03:30:58Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
-        "stars": 64790,
-        "starDelta24h": 0,
-        "forks": 4925
+        "stars": 130549,
+        "starDelta24h": 7,
+        "forks": 19265
       },
-      "isWatchlist": false,
+      "isWatchlist": true,
       "isNew": false,
       "category": "agent-tech",
-      "score": 79,
+      "score": 80,
       "signals": [
-        "Agent 主题匹配"
-      ]
-    },
-    {
-      "id": "e70af22d37d15b2a",
-      "title": "siyuan-note/siyuan",
-      "descriptionOriginal": "A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript and golang.",
-      "url": "https://github.com/siyuan-note/siyuan",
-      "source": "GitHub · siyuan-note",
-      "sourceType": "github",
-      "topics": [
-        "agentic-ai",
-        "ai-agent",
-        "digital-garden",
-        "electron",
-        "knowledge-base",
-        "knowledge-graph",
-        "local-first",
-        "markdown",
-        "mcp",
-        "note-taking",
-        "notebook",
-        "notes-app",
-        "pdf",
-        "pkm",
-        "s3",
-        "self-hosted",
-        "siyuan",
-        "webdav",
-        "wiki"
-      ],
-      "publishedAt": "2026-08-05T01:12:54Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
-      "language": "en",
-      "metrics": {
-        "stars": 45626,
-        "starDelta24h": 0,
-        "forks": 2930
-      },
-      "isWatchlist": false,
-      "isNew": false,
-      "category": "agent-tech",
-      "score": 78,
-      "signals": [
+        "重点关注项目",
+        "24h Star 增长",
         "Agent 主题匹配"
       ]
     },
@@ -622,79 +617,19 @@
         "supermemory"
       ],
       "publishedAt": "2026-08-04T18:32:00Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
-        "stars": 89580,
-        "starDelta24h": 0,
+        "stars": 89582,
+        "starDelta24h": 2,
         "forks": 7803
       },
       "isWatchlist": false,
       "isNew": false,
       "category": "agent-tech",
-      "score": 78,
+      "score": 80,
       "signals": [
-        "Agent 主题匹配"
-      ]
-    },
-    {
-      "id": "9813825049c75bfe",
-      "title": "langflow-ai/langflow",
-      "descriptionOriginal": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-      "url": "https://github.com/langflow-ai/langflow",
-      "source": "GitHub · langflow-ai",
-      "sourceType": "github",
-      "topics": [
-        "agents",
-        "chatgpt",
-        "generative-ai",
-        "large-language-models",
-        "multiagent",
-        "react-flow"
-      ],
-      "publishedAt": "2026-08-05T02:05:14Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
-      "language": "en",
-      "metrics": {
-        "stars": 152843,
-        "starDelta24h": 0,
-        "forks": 9798
-      },
-      "isWatchlist": false,
-      "isNew": false,
-      "category": "agent-tech",
-      "score": 77,
-      "signals": [
-        "Agent 主题匹配"
-      ]
-    },
-    {
-      "id": "fae31da6c227cfde",
-      "title": "Shubhamsaboo/awesome-llm-apps",
-      "descriptionOriginal": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "source": "GitHub · Shubhamsaboo",
-      "sourceType": "github",
-      "topics": [
-        "agents",
-        "llms",
-        "python",
-        "rag"
-      ],
-      "publishedAt": "2026-08-03T03:30:58Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
-      "language": "en",
-      "metrics": {
-        "stars": 130542,
-        "starDelta24h": 0,
-        "forks": 19263
-      },
-      "isWatchlist": true,
-      "isNew": false,
-      "category": "agent-tech",
-      "score": 77,
-      "signals": [
-        "重点关注项目",
+        "24h Star 增长",
         "Agent 主题匹配"
       ]
     },
@@ -727,18 +662,19 @@
         "tree-sitter"
       ],
       "publishedAt": "2026-08-05T00:42:01Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
-        "stars": 102556,
-        "starDelta24h": 0,
-        "forks": 9956
+        "stars": 102570,
+        "starDelta24h": 14,
+        "forks": 9957
       },
       "isWatchlist": false,
       "isNew": false,
       "category": "agent-tech",
-      "score": 76,
+      "score": 79,
       "signals": [
+        "24h Star 增长",
         "Agent 主题匹配"
       ]
     },
@@ -751,19 +687,110 @@
       "sourceType": "github",
       "topics": [],
       "publishedAt": "2026-08-04T23:54:25Z",
-      "collectedAt": "2026-08-05T02:27:16.255Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
       "language": "en",
       "metrics": {
-        "stars": 89213,
-        "starDelta24h": 0,
-        "forks": 11383
+        "stars": 89216,
+        "starDelta24h": 3,
+        "forks": 11382
       },
       "isWatchlist": true,
       "isNew": false,
       "category": "agent-tech",
-      "score": 76,
+      "score": 78,
       "signals": [
         "重点关注项目",
+        "24h Star 增长",
+        "Agent 主题匹配"
+      ]
+    },
+    {
+      "id": "d8ff876dfb1eadf0",
+      "title": "nexu-io/open-design",
+      "descriptionOriginal": "🎨 The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / Gemini / OpenCode / Qwen & 20+ CLIs via BYOK.",
+      "url": "https://github.com/nexu-io/open-design",
+      "source": "GitHub · nexu-io",
+      "sourceType": "github",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design",
+        "coding-agents",
+        "cursor-design",
+        "design-systems",
+        "design-tools",
+        "desktop-app",
+        "figma-alternative",
+        "generative-ai",
+        "hermes-agent",
+        "local-first",
+        "no-code",
+        "prototyping",
+        "ui-generator",
+        "vibe-coding"
+      ],
+      "publishedAt": "2026-08-05T02:27:04Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
+      "language": "en",
+      "metrics": {
+        "stars": 83696,
+        "starDelta24h": 8,
+        "forks": 9719
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 78,
+      "signals": [
+        "24h Star 增长",
+        "Agent 主题匹配"
+      ]
+    },
+    {
+      "id": "e70af22d37d15b2a",
+      "title": "siyuan-note/siyuan",
+      "descriptionOriginal": "A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript and golang.",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "source": "GitHub · siyuan-note",
+      "sourceType": "github",
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "digital-garden",
+        "electron",
+        "knowledge-base",
+        "knowledge-graph",
+        "local-first",
+        "markdown",
+        "mcp",
+        "note-taking",
+        "notebook",
+        "notes-app",
+        "pdf",
+        "pkm",
+        "s3",
+        "self-hosted",
+        "siyuan",
+        "webdav",
+        "wiki"
+      ],
+      "publishedAt": "2026-08-05T01:12:54Z",
+      "collectedAt": "2026-08-05T02:52:14.979Z",
+      "language": "en",
+      "metrics": {
+        "stars": 45626,
+        "starDelta24h": 0,
+        "forks": 2930
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 78,
+      "signals": [
         "Agent 主题匹配"
       ]
     }
