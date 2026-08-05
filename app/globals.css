@@ -387,7 +387,16 @@ main {
 }
 
 .metric-group {
+  flex: 0 0 auto;
+  white-space: nowrap;
   text-align: right;
+}
+
+.card-footer > span:first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .digest-intro {

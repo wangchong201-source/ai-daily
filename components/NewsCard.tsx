@@ -39,13 +39,15 @@ export function NewsCard({ item, rank, featured = false }: NewsCardProps) {
         {item.descriptionOriginal}
       </p>
 
-      {visibleSignals.length > 0 ? (
-        <div className="signals" aria-label="上榜理由">
-          {visibleSignals.map((signal) => (
-            <span key={signal}>{signal}</span>
-          ))}
-        </div>
-      ) : null}
+      <div
+        className="signals"
+        aria-label={visibleSignals.length > 0 ? "上榜理由" : undefined}
+        aria-hidden={visibleSignals.length === 0 ? true : undefined}
+      >
+        {visibleSignals.map((signal) => (
+          <span key={signal}>{signal}</span>
+        ))}
+      </div>
 
       <footer className="card-footer">
         <span>{item.source}</span>
