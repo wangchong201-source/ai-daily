@@ -8,10 +8,13 @@ test("creates a script-free GitHub Pages homepage with repository-prefixed asset
   const html = await readFile(new URL("index.html", outputRoot), "utf8");
 
   assert.match(html, /AI 日报/);
+  assert.match(html, /想象力比知识更重要/);
   assert.match(html, /href="\/ai-daily\/archive"/);
+  assert.match(html, /href="\/ai-daily\/daily\/2026-08-05"/);
   assert.match(html, /href="\/ai-daily\/_next\/static\/css\//);
   assert.doesNotMatch(html, /<script\b/i);
   assert.doesNotMatch(html, /chatgpt\.site/i);
+  assert.doesNotMatch(html, /规则筛选|Agent 主题匹配/);
 });
 
 test("exports archive, daily issue, social card, and nojekyll marker", async () => {

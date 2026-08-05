@@ -83,13 +83,6 @@ export function buildSignals(item) {
   if (item.isRelease) signals.push("新 Release");
   if (item.isNew) signals.push("近期新项目");
 
-  const haystack = normalizedText(
-    [item.title, item.descriptionOriginal, ...(item.topics ?? [])].join(" "),
-  );
-  if (agentTerms.some((term) => haystack.includes(term))) {
-    signals.push("Agent 主题匹配");
-  }
-
   return [...new Set(signals)].slice(0, 3);
 }
 

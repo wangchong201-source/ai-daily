@@ -112,6 +112,79 @@ a:focus-visible {
   border-color: var(--ink);
 }
 
+.date-picker {
+  position: relative;
+}
+
+.date-picker summary {
+  padding: 10px 0;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  list-style: none;
+}
+
+.date-picker summary::-webkit-details-marker {
+  display: none;
+}
+
+.date-picker summary::after {
+  content: "↓";
+  display: inline-block;
+  margin-left: 6px;
+  transition: transform 160ms ease;
+}
+
+.date-picker[open] summary {
+  border-color: var(--ink);
+}
+
+.date-picker[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.date-picker-menu {
+  position: absolute;
+  top: calc(100% + 14px);
+  right: 0;
+  width: min(320px, calc(100vw - 28px));
+  max-height: min(440px, 70vh);
+  overflow-y: auto;
+  padding: 12px;
+  background: var(--panel);
+  border: 1px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.date-picker-menu > strong {
+  display: block;
+  padding: 8px 10px 12px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+
+.primary-nav .date-picker-menu a {
+  padding: 11px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--line);
+  border-bottom: 0;
+  line-height: 1.4;
+}
+
+.primary-nav .date-picker-menu a:hover {
+  background: var(--signal);
+}
+
+.date-picker-menu small {
+  padding: 3px 5px;
+  background: var(--ink);
+  color: white;
+  font-size: 9px;
+}
+
 main {
   width: min(calc(100% - 48px), var(--max-width));
   margin: 0 auto;

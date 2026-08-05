@@ -11,6 +11,10 @@ interface NewsCardProps {
 }
 
 export function NewsCard({ item, rank, featured = false }: NewsCardProps) {
+  const visibleSignals = item.signals.filter(
+    (signal) => signal !== "Agent 主题匹配",
+  );
+
   return (
     <article className={featured ? "news-card news-card-featured" : "news-card"}>
       <div className="card-topline">
@@ -35,11 +39,13 @@ export function NewsCard({ item, rank, featured = false }: NewsCardProps) {
         {item.descriptionOriginal}
       </p>
 
-      <div className="signals" aria-label="上榜理由">
-        {item.signals.map((signal) => (
-          <span key={signal}>{signal}</span>
-        ))}
-      </div>
+      {visibleSignals.length > 0 ? (
+        <div className="signals" aria-label="上榜理由">
+          {visibleSignals.map((signal) => (
+            <span key={signal}>{signal}</span>
+          ))}
+        </div>
+      ) : null}
 
       <footer className="card-footer">
         <span>{item.source}</span>
