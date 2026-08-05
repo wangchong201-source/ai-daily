@@ -15,7 +15,7 @@ export function IssueHero({ issue }: { issue: DailyIssue }) {
         <div className="issue-meta">
           <span>{formatIssueDate(issue.date)}</span>
           <span>北京时间 {formatTime(issue.generatedAt)} 更新</span>
-          <span>规则筛选 · 无大模型摘要</span>
+          <span>“想象力比知识更重要。”——爱因斯坦</span>
         </div>
       </div>
 

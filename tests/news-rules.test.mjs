@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  buildSignals,
   classifyItem,
   dedupeItems,
   orderIssue,
@@ -25,7 +26,7 @@ function item(overrides = {}) {
     collectedAt: now.toISOString(),
     language: "en",
     score: 80,
-    signals: ["Agent 主题匹配"],
+    signals: ["24h Star 增长"],
     ...overrides,
   };
 }
@@ -34,6 +35,11 @@ test("creates stable ids and classifies agent projects", () => {
   assert.equal(stableId("https://example.com/a"), stableId("https://example.com/a"));
   assert.notEqual(stableId("https://example.com/a"), stableId("https://example.com/b"));
   assert.equal(classifyItem(item()), "agent-tech");
+});
+
+test("does not publish the redundant agent theme signal", () => {
+  const signals = buildSignals(item({ metrics: { starDelta24h: 2 } }));
+  assert.deepEqual(signals, ["24h Star 增长"]);
 });
 
 test("scores recent authoritative items above stale equivalents", () => {

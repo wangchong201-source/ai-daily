@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { Geist, Geist_Mono, Noto_Sans_SC } from "next/font/google";
 import { SiteHeader } from "@/components/SiteHeader";
+import { getArchive } from "@/lib/data";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -65,17 +66,19 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const archive = await getArchive();
+
   return (
     <html lang="zh-CN">
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${notoSansSC.variable}`}
       >
-        <SiteHeader />
+        <SiteHeader issues={archive.issues} />
         {children}
         <footer className="site-footer">
           <div>

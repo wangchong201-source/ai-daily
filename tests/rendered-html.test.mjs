@@ -34,7 +34,10 @@ test("server-renders the finished AI Daily homepage", async () => {
   const html = await response.text();
   assert.match(html, /<title>AI 日报｜AI 热点与 Agent 技术<\/title>/i);
   assert.match(html, /穿过噪声/);
-  assert.match(html, /规则筛选/);
+  assert.match(html, /想象力比知识更重要/);
+  assert.match(html, /<summary>日期<\/summary>/);
+  assert.match(html, /href="\/daily\/2026-08-05"/);
+  assert.doesNotMatch(html, /规则筛选|Agent 主题匹配/);
   assert.match(html, /href="\/archive"/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/i);
 });

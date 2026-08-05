@@ -1,6 +1,8 @@
 import Link from "next/link";
+import { formatIssueDate } from "@/lib/data";
+import type { ArchiveEntry } from "@/lib/types";
 
-export function SiteHeader() {
+export function SiteHeader({ issues }: { issues: ArchiveEntry[] }) {
   return (
     <header className="site-header">
       <div className="site-header-inner">
@@ -12,7 +14,18 @@ export function SiteHeader() {
           </span>
         </Link>
         <nav className="primary-nav" aria-label="主导航">
-          <Link href="/">今日</Link>
+          <details className="date-picker">
+            <summary>日期</summary>
+            <div className="date-picker-menu">
+              <strong>选择日报日期</strong>
+              {issues.map((issue, index) => (
+                <Link href={`/daily/${issue.date}`} key={issue.date}>
+                  <span>{formatIssueDate(issue.date)}</span>
+                  {index === 0 ? <small>最新</small> : null}
+                </Link>
+              ))}
+            </div>
+          </details>
           <Link href="/archive">归档</Link>
           <a
             href="https://github.com/topics/ai-agent"
