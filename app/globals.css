@@ -387,7 +387,16 @@ main {
 }
 
 .metric-group {
+  flex: 0 0 auto;
+  white-space: nowrap;
   text-align: right;
+}
+
+.card-footer > span:first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .digest-intro {
@@ -584,12 +593,6 @@ main {
   margin: 8px 0 0;
   color: var(--muted);
   font-size: 13px;
-}
-
-@media (min-width: 681px) {
-  .card-grid .card-footer {
-    min-height: 65px;
-  }
 }
 
 @media (max-width: 960px) {
