@@ -1,0 +1,30 @@
+import assert from "node:assert/strict";
+import { access, readFile, readdir } from "node:fs/promises";
+import test from "node:test";
+
+const outputRoot = new URL("../_site/", import.meta.url);
+
+test("creates a script-free GitHub Pages homepage with repository-prefixed assets", async () => {
+  const html = await readFile(new URL("index.html", outputRoot), "utf8");
+
+  assert.match(html, /AI 日报/);
+  assert.match(html, /href="\/ai-daily\/archive"/);
+  assert.match(html, /href="\/ai-daily\/_next\/static\/css\//);
+  assert.doesNotMatch(html, /<script\b/i);
+  assert.doesNotMatch(html, /chatgpt\.site/i);
+});
+
+test("exports archive, daily issue, social card, and nojekyll marker", async () => {
+  const archive = await readFile(new URL("archive/index.html", outputRoot), "utf8");
+  assert.match(archive, /AI 日报归档/);
+
+  await access(new URL("daily/2026-08-05/index.html", outputRoot));
+  await access(new URL("og.png", outputRoot));
+  await access(new URL(".nojekyll", outputRoot));
+
+  const cssDirectory = new URL("_next/static/css/", outputRoot);
+  const cssFiles = (await readdir(cssDirectory)).filter((name) => name.endsWith(".css"));
+  assert.ok(cssFiles.length > 0);
+  const css = await readFile(new URL(cssFiles[0], cssDirectory), "utf8");
+  assert.doesNotMatch(css, /url\(\/_next\//);
+});

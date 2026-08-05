@@ -42,3 +42,5 @@ yarn-error.log*
 /.npm-cache/
 /.codex-dev.out
 /.codex-dev.err
+
+/_site/
