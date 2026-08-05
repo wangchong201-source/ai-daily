@@ -36,3 +36,7 @@ GitHub Actions 每天北京时间 08:00 自动运行。校验失败时不会覆�
 ## 远程数据
 
 部署后可设置 `AI_DAILY_DATA_BASE_URL`，指向公开仓库的 raw 内容根地址。未设置时，网站使用构建时随附的已验证日报数据。
+
+## GitHub Pages 镜像
+
+仓库通过 GitHub Actions 自动生成纯静态镜像，地址为：https://wangchong201-source.github.io/ai-daily/ 。每次日报任务成功后会自动重新发布。
