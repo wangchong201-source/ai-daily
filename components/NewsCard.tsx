@@ -49,21 +49,11 @@ export function NewsCard({ item, rank, featured = false }: NewsCardProps) {
 
       <footer className="card-footer">
         <span>{item.source}</span>
-        <span className="metric-group">
-          {item.metrics ? (
-            <>
-              <span>★ {compactNumber(item.metrics.stars)}</span>
-              {item.metrics.starDelta24h > 0 ? (
-                <span className="delta">
-                  +{compactNumber(item.metrics.starDelta24h)} / 24h
-                </span>
-              ) : null}
-            </>
-          ) : (
-            <span>指标待首次同步</span>
-          )}
-          <strong>{item.score}</strong>
-        </span>
+        {item.metrics ? (
+          <span className="metric-group">
+            ★ {compactNumber(item.metrics.stars)}
+          </span>
+        ) : null}
       </footer>
     </article>
   );

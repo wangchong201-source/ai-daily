@@ -15,6 +15,12 @@ test("creates a script-free GitHub Pages homepage with repository-prefixed asset
   assert.doesNotMatch(html, /<script\b/i);
   assert.doesNotMatch(html, /chatgpt\.site/i);
   assert.doesNotMatch(html, /规则筛选|Agent 主题匹配/);
+  assert.match(html, /★/);
+  assert.match(html, /3\.9万/);
+  assert.doesNotMatch(
+    html,
+    /\+2 \/ 24h|指标待首次同步|>92<|查看历史日报|保留原始标题与简介|来源可追溯|规则自动审核/,
+  );
 });
 
 test("exports archive, daily issue, social card, and nojekyll marker", async () => {

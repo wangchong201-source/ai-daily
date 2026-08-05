@@ -85,11 +85,6 @@ export default async function RootLayout({
             <strong>AI 日报</strong>
             <p>每天 08:00，把真正值得关注的 AI 信号交到你手上。</p>
           </div>
-          <div className="footer-note">
-            <span>保留原始标题与简介</span>
-            <span>来源可追溯</span>
-            <span>规则自动审核</span>
-          </div>
         </footer>
       </body>
     </html>
