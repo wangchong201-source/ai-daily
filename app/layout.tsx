@@ -83,7 +83,7 @@ export default async function RootLayout({
         <footer className="site-footer">
           <div>
             <strong>AI 日报</strong>
-            <p>每天 08:00，把真正值得关注的 AI 信号交到你手上。</p>
+            <p>每天 09:15，把真正值得关注的 AI 信号交到你手上。</p>
           </div>
         </footer>
       </body>

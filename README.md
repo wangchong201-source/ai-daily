@@ -31,7 +31,7 @@ node scripts/collect-news.mjs
 npm test
 ```
 
-GitHub Actions 每天北京时间 08:00 自动运行。校验失败时不会覆盖上一期日报。
+GitHub Actions 每天北京时间 09:15 自动运行。校验失败时不会覆盖上一期日报。
 
 ## 远程数据
 
