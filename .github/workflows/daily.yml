@@ -2,7 +2,7 @@ name: Generate AI Daily
 
 on:
   schedule:
-    - cron: "0 8 * * *"
+    - cron: "15 9 * * *"
       timezone: "Asia/Shanghai"
   workflow_dispatch:
 
