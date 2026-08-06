@@ -44,7 +44,7 @@ jobs:
 
       - name: Build static mirror
         env:
-          AI_DAILY_DATA_BASE_URL: https://raw.githubusercontent.com/wangchong201-source/ai-daily/main
+          AI_DAILY_DATA_BASE_URL: https://raw.githubusercontent.com/wangchong201-source/ai-daily/${{ github.sha }}
           PAGES_ORIGIN: https://wangchong201-source.github.io
         run: npm run build:pages
 
