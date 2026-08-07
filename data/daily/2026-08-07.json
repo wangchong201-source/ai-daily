@@ -1,0 +1,822 @@
+{
+  "date": "2026-08-07",
+  "generatedAt": "2026-08-07T03:01:54.163Z",
+  "items": [
+    {
+      "id": "642743ad9061795a",
+      "title": "langchain-ai/langgraph",
+      "descriptionOriginal": "Build resilient agents.",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "source": "GitHub · langchain-ai",
+      "sourceType": "github",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "deepagents",
+        "enterprise",
+        "framework",
+        "gemini",
+        "generative-ai",
+        "langchain",
+        "langgraph",
+        "llm",
+        "multiagent",
+        "open-source",
+        "openai",
+        "pydantic",
+        "python",
+        "rag"
+      ],
+      "publishedAt": "2026-08-06T22:17:26Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 39069,
+        "starDelta24h": 50,
+        "forks": 6578
+      },
+      "isWatchlist": true,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 96,
+      "signals": [
+        "重点关注项目",
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "c5a32632e586ab2c",
+      "title": "langchain-ai/langchain",
+      "descriptionOriginal": "The agent engineering platform.",
+      "url": "https://github.com/langchain-ai/langchain",
+      "source": "GitHub · langchain-ai",
+      "sourceType": "github",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "deepagents",
+        "enterprise",
+        "framework",
+        "gemini",
+        "generative-ai",
+        "langchain",
+        "langgraph",
+        "llm",
+        "multiagent",
+        "open-source",
+        "openai",
+        "pydantic",
+        "python",
+        "rag",
+        "typescript"
+      ],
+      "publishedAt": "2026-08-07T01:50:06Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 143578,
+        "starDelta24h": 43,
+        "forks": 23923
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 91,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "97dcab4759c83fdb",
+      "title": "langgenius/dify",
+      "descriptionOriginal": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "url": "https://github.com/langgenius/dify",
+      "source": "GitHub · langgenius",
+      "sourceType": "github",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "automation",
+        "claude",
+        "genai",
+        "gpt",
+        "llm",
+        "low-code",
+        "mcp",
+        "nextjs",
+        "no-code",
+        "openai",
+        "orchestration",
+        "python",
+        "rag",
+        "skills",
+        "workflow"
+      ],
+      "publishedAt": "2026-08-07T02:55:58Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 151610,
+        "starDelta24h": 81,
+        "forks": 23936
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 91,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "e7f1aab302e1f037",
+      "title": "run-llama/llama_index",
+      "descriptionOriginal": "LlamaIndex is the leading document agent and OCR platform",
+      "url": "https://github.com/run-llama/llama_index",
+      "source": "GitHub · run-llama",
+      "sourceType": "github",
+      "topics": [
+        "agents",
+        "application",
+        "data",
+        "fine-tuning",
+        "framework",
+        "llamaindex",
+        "llm",
+        "multi-agents",
+        "rag",
+        "vector-database"
+      ],
+      "publishedAt": "2026-08-06T21:24:16Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 51436,
+        "starDelta24h": 21,
+        "forks": 7883
+      },
+      "isWatchlist": true,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 91,
+      "signals": [
+        "重点关注项目",
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "3763c3e63f841c3b",
+      "title": "From asking to doing: How the world is putting ChatGPT to work",
+      "descriptionOriginal": "New OpenAI Signals data shows how people use ChatGPT worldwide, with country-level insights on adoption, usage trends, and evolving behavior.",
+      "url": "https://openai.com/index/how-the-world-is-putting-chatgpt-to-work",
+      "source": "OpenAI 官方",
+      "sourceType": "official",
+      "topics": [],
+      "publishedAt": "2026-08-06T00:00:00.000Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "isWatchlist": true,
+      "category": "official",
+      "score": 52,
+      "signals": [
+        "官方来源",
+        "重点关注项目"
+      ]
+    },
+    {
+      "id": "638846f7379e6538",
+      "title": "HKUDS/nanobot",
+      "descriptionOriginal": "Ultra-lightweight, open-source, self-hosted personal AI agent framework in Python with WebUI, tools, memory, MCP, multi-agent workflows, automation, and chat apps",
+      "url": "https://github.com/HKUDS/nanobot",
+      "source": "GitHub · HKUDS",
+      "sourceType": "github",
+      "topics": [
+        "agent-framework",
+        "ai-agent",
+        "ai-agents",
+        "chatbot",
+        "chatops",
+        "discord-bot",
+        "llm-agents",
+        "llms",
+        "local-llm",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "openai-compatible",
+        "openclaw",
+        "personal-ai-assistant",
+        "python",
+        "self-hosted",
+        "telegram-bot-ai-assistant",
+        "webui",
+        "workflow-automation"
+      ],
+      "publishedAt": "2026-08-07T02:53:55Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 46713,
+        "starDelta24h": 16,
+        "forks": 8271
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 88,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "85b23a6c94bb0832",
+      "title": "Mintplex-Labs/anything-llm",
+      "descriptionOriginal": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "source": "GitHub · Mintplex-Labs",
+      "sourceType": "github",
+      "topics": [
+        "agent-computer",
+        "agent-harness",
+        "agent-orchestration",
+        "agentic-ai",
+        "ai-agents",
+        "computer-use",
+        "hermes-agent",
+        "llm",
+        "local-ai",
+        "localai",
+        "multimodal",
+        "no-code",
+        "open-claw",
+        "rag",
+        "self-hosted-ai",
+        "vector-database"
+      ],
+      "publishedAt": "2026-08-06T23:47:23Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 64436,
+        "starDelta24h": 23,
+        "forks": 7084
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 87,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "82fcf33f253d184e",
+      "title": "openai/openai-agents-python",
+      "descriptionOriginal": "A lightweight, powerful framework for multi-agent workflows",
+      "url": "https://github.com/openai/openai-agents-python",
+      "source": "GitHub · openai",
+      "sourceType": "github",
+      "topics": [
+        "agents",
+        "ai",
+        "framework",
+        "harness",
+        "llm",
+        "openai",
+        "python"
+      ],
+      "publishedAt": "2026-08-07T02:29:39Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 28453,
+        "starDelta24h": 29,
+        "forks": 4455
+      },
+      "isWatchlist": true,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 87,
+      "signals": [
+        "重点关注项目",
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "668711a6e1072822",
+      "title": "headroomlabs-ai/headroom",
+      "descriptionOriginal": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "source": "GitHub · headroomlabs-ai",
+      "sourceType": "github",
+      "topics": [
+        "agent",
+        "ai",
+        "anthropic",
+        "claude-code",
+        "compression",
+        "context-engineering",
+        "context-window",
+        "cursor",
+        "fastapi",
+        "langchain",
+        "llm",
+        "mcp",
+        "openai",
+        "prompt-engineering",
+        "proxy",
+        "python",
+        "rag",
+        "token-optimization",
+        "tokens",
+        "typescript"
+      ],
+      "publishedAt": "2026-08-07T02:27:48Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 65253,
+        "starDelta24h": 113,
+        "forks": 4965
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 85,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "c1af6b58492f9bf4",
+      "title": "browser-use/browser-use",
+      "descriptionOriginal": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.",
+      "url": "https://github.com/browser-use/browser-use",
+      "source": "GitHub · browser-use",
+      "sourceType": "github",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "browser-automation",
+        "browser-use",
+        "llm",
+        "playwright",
+        "python"
+      ],
+      "publishedAt": "2026-08-06T18:27:59Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 108107,
+        "starDelta24h": 71,
+        "forks": 11880
+      },
+      "isWatchlist": true,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 84,
+      "signals": [
+        "重点关注项目",
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "5ff4bf30ae94874f",
+      "title": "infiniflow/ragflow",
+      "descriptionOriginal": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
+      "url": "https://github.com/infiniflow/ragflow",
+      "source": "GitHub · infiniflow",
+      "sourceType": "github",
+      "topics": [
+        "agent-harness",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai",
+        "ai-agents",
+        "context-engine",
+        "context-engineering",
+        "context-management",
+        "harness-engineering",
+        "knowledge-compilation",
+        "llm-apps",
+        "rag",
+        "retrieval-augmented-generation"
+      ],
+      "publishedAt": "2026-08-07T02:06:04Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 86989,
+        "starDelta24h": 39,
+        "forks": 10219
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 84,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "aee9f0d16c69308f",
+      "title": "strands-agents/harness-sdk",
+      "descriptionOriginal": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
+      "url": "https://github.com/strands-agents/harness-sdk",
+      "source": "GitHub · strands-agents",
+      "sourceType": "github",
+      "topics": [
+        "agent-framework",
+        "agentic",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "autonomous-agents",
+        "bedrock",
+        "generative-ai",
+        "harness",
+        "llm",
+        "llm-agent",
+        "mcp",
+        "multi-agent-systems",
+        "openai",
+        "python",
+        "sdk",
+        "strands-agents",
+        "typescript"
+      ],
+      "publishedAt": "2026-08-07T00:26:20Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 6826,
+        "starDelta24h": 14,
+        "forks": 1013
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 84,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "715b6bc81ab4b4ff",
+      "title": "crewAIInc/crewAI",
+      "descriptionOriginal": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "source": "GitHub · crewAIInc",
+      "sourceType": "github",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "aiagentframework",
+        "llms"
+      ],
+      "publishedAt": "2026-08-06T22:01:45Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 56712,
+        "starDelta24h": 24,
+        "forks": 8085
+      },
+      "isWatchlist": true,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 83,
+      "signals": [
+        "重点关注项目",
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "f74d5b6b78b8a1a4",
+      "title": "DeusData/codebase-memory-mcp",
+      "descriptionOriginal": "High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average repo in milliseconds. 158 languages, sub-ms queries, 99% fewer tokens. Single static binary, zero dependencies.",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "source": "GitHub · DeusData",
+      "sourceType": "github",
+      "topics": [
+        "aider",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-intelligence",
+        "codex",
+        "cursor",
+        "cypher",
+        "developer-tools",
+        "gemini-cli",
+        "graph-visualization",
+        "kilocode",
+        "knowledge-graph",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "opencode",
+        "sqlite",
+        "tree-sitter",
+        "windsurf"
+      ],
+      "publishedAt": "2026-08-07T02:41:52Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 37870,
+        "starDelta24h": 187,
+        "forks": 3019
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 81,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "9813825049c75bfe",
+      "title": "langflow-ai/langflow",
+      "descriptionOriginal": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "url": "https://github.com/langflow-ai/langflow",
+      "source": "GitHub · langflow-ai",
+      "sourceType": "github",
+      "topics": [
+        "agents",
+        "chatgpt",
+        "generative-ai",
+        "large-language-models",
+        "multiagent",
+        "react-flow"
+      ],
+      "publishedAt": "2026-08-07T01:41:03Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 152903,
+        "starDelta24h": 22,
+        "forks": 9824
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 81,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "a79661a3e9ab285d",
+      "title": "mcp-use/mcp-use",
+      "descriptionOriginal": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
+      "url": "https://github.com/mcp-use/mcp-use",
+      "source": "GitHub · mcp-use",
+      "sourceType": "github",
+      "topics": [
+        "agentic-framework",
+        "ai",
+        "apps-sdk",
+        "chatgpt",
+        "claude-code",
+        "claude-connectors",
+        "llms",
+        "mcp",
+        "mcp-apps",
+        "mcp-client",
+        "mcp-gateway",
+        "mcp-inspector",
+        "mcp-server",
+        "mcp-servers",
+        "mcp-tools",
+        "mcp-ui",
+        "model-context-protocol",
+        "modelcontextprotocol",
+        "openclaw",
+        "skills"
+      ],
+      "publishedAt": "2026-08-06T22:50:45Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 10454,
+        "starDelta24h": 0,
+        "forks": 1406
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 81,
+      "signals": []
+    },
+    {
+      "id": "d8ff876dfb1eadf0",
+      "title": "nexu-io/open-design",
+      "descriptionOriginal": "🎨 The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / Gemini / OpenCode / Qwen & 20+ CLIs via BYOK.",
+      "url": "https://github.com/nexu-io/open-design",
+      "source": "GitHub · nexu-io",
+      "sourceType": "github",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design",
+        "coding-agents",
+        "cursor-design",
+        "design-systems",
+        "design-tools",
+        "desktop-app",
+        "figma-alternative",
+        "generative-ai",
+        "hermes-agent",
+        "local-first",
+        "no-code",
+        "prototyping",
+        "ui-generator",
+        "vibe-coding"
+      ],
+      "publishedAt": "2026-08-07T02:59:56Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 84228,
+        "starDelta24h": 147,
+        "forks": 9807
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 81,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "e70af22d37d15b2a",
+      "title": "siyuan-note/siyuan",
+      "descriptionOriginal": "A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript and golang.",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "source": "GitHub · siyuan-note",
+      "sourceType": "github",
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "digital-garden",
+        "electron",
+        "knowledge-base",
+        "knowledge-graph",
+        "local-first",
+        "markdown",
+        "mcp",
+        "note-taking",
+        "notebook",
+        "notes-app",
+        "pdf",
+        "pkm",
+        "s3",
+        "self-hosted",
+        "siyuan",
+        "webdav",
+        "wiki"
+      ],
+      "publishedAt": "2026-08-07T02:54:58Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 45655,
+        "starDelta24h": 8,
+        "forks": 2935
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 81,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "da5e5724c2e93828",
+      "title": "CopilotKit/CopilotKit",
+      "descriptionOriginal": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "source": "GitHub · CopilotKit",
+      "sourceType": "github",
+      "topics": [
+        "agent",
+        "agent-native",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agent",
+        "ai-assistant",
+        "assistant",
+        "assistant-chat-bots",
+        "copilot",
+        "copilot-chat",
+        "generative-ui",
+        "js",
+        "llm",
+        "nextjs",
+        "open-source",
+        "react",
+        "reactjs",
+        "ts",
+        "typescript"
+      ],
+      "publishedAt": "2026-08-07T02:23:13Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 36571,
+        "starDelta24h": 55,
+        "forks": 4515
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 79,
+      "signals": [
+        "24h Star 增长"
+      ]
+    },
+    {
+      "id": "c290a2acf859c75b",
+      "title": "Graphify-Labs/graphify",
+      "descriptionOriginal": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "source": "GitHub · Graphify-Labs",
+      "sourceType": "github",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-search",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "gemini",
+        "graphrag",
+        "knowledge-graph",
+        "leiden",
+        "llm",
+        "mcp",
+        "openclaw",
+        "rag",
+        "skills",
+        "tree-sitter"
+      ],
+      "publishedAt": "2026-08-06T16:45:55Z",
+      "collectedAt": "2026-08-07T03:01:54.163Z",
+      "language": "en",
+      "metrics": {
+        "stars": 103567,
+        "starDelta24h": 352,
+        "forks": 10064
+      },
+      "isWatchlist": false,
+      "isNew": false,
+      "category": "agent-tech",
+      "score": 79,
+      "signals": [
+        "24h Star 增长"
+      ]
+    }
+  ],
+  "sourceHealth": {
+    "github": {
+      "status": "ok",
+      "count": 56
+    },
+    "OpenAI 官方": {
+      "status": "ok",
+      "count": 8
+    },
+    "Google DeepMind 官方": {
+      "status": "ok",
+      "count": 1
+    },
+    "Hugging Face 官方": {
+      "status": "ok",
+      "count": 2
+    }
+  }
+}

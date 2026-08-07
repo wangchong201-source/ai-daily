@@ -1,6 +1,12 @@
 {
-  "latest": "2026-08-06",
+  "latest": "2026-08-07",
   "issues": [
+    {
+      "date": "2026-08-07",
+      "generatedAt": "2026-08-07T03:01:54.163Z",
+      "itemCount": 20,
+      "leadTitle": "langchain-ai/langgraph"
+    },
     {
       "date": "2026-08-06",
       "generatedAt": "2026-08-06T09:26:49.781Z",

@@ -1,285 +1,285 @@
 {
-  "capturedAt": "2026-08-06T09:26:49.781Z",
+  "capturedAt": "2026-08-07T03:01:54.163Z",
   "repositories": {
     "NousResearch/hermes-agent": {
-      "stars": 226315,
-      "forks": 44094,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 226647,
+      "forks": 44236,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "Panniantong/Agent-Reach": {
-      "stars": 67217,
-      "forks": 5609,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 67712,
+      "forks": 5670,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "santifer/career-ops": {
-      "stars": 62994,
-      "forks": 12421,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 63088,
+      "forks": 12437,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "ZhuLinsen/daily_stock_analysis": {
-      "stars": 60219,
-      "forks": 51536,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 60273,
+      "forks": 51577,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "CherryHQ/cherry-studio": {
-      "stars": 49810,
-      "forks": 4720,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 49926,
+      "forks": 4728,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "HKUDS/nanobot": {
-      "stars": 46697,
-      "forks": 8260,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 46713,
+      "forks": 8271,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "zhayujie/CowAgent": {
-      "stars": 46360,
-      "forks": 10297,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 46385,
+      "forks": 10298,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "siyuan-note/siyuan": {
-      "stars": 45647,
+      "stars": 45655,
       "forks": 2935,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "hugohe3/ppt-master": {
-      "stars": 43420,
-      "forks": 3569,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 43563,
+      "forks": 3577,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "CopilotKit/CopilotKit": {
-      "stars": 36516,
-      "forks": 4508,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 36571,
+      "forks": 4515,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "agentscope-ai/agentscope": {
-      "stars": 28641,
-      "forks": 3303,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 28680,
+      "forks": 3310,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "letta-ai/letta": {
-      "stars": 24112,
-      "forks": 2566,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 24131,
+      "forks": 2569,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "HKUDS/DeepCode": {
-      "stars": 16229,
-      "forks": 2116,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 16255,
+      "forks": 2118,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "lsdefine/GenericAgent": {
-      "stars": 13676,
+      "stars": 13680,
       "forks": 1585,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "strands-agents/harness-sdk": {
-      "stars": 6812,
-      "forks": 1012,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 6826,
+      "forks": 1013,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "jeinlee1991/chinese-llm-benchmark": {
-      "stars": 6350,
+      "stars": 6352,
       "forks": 261,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "Mai-with-u/MaiBot": {
-      "stars": 5662,
-      "forks": 590,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 5672,
+      "forks": 591,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "areal-project/AReaL": {
-      "stars": 5643,
+      "stars": 5646,
       "forks": 573,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "gptme/gptme": {
-      "stars": 4374,
-      "forks": 398,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 4376,
+      "forks": 399,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "HolmesGPT/holmesgpt": {
-      "stars": 3009,
+      "stars": 3012,
       "forks": 431,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "langflow-ai/langflow": {
-      "stars": 152881,
-      "forks": 9812,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 152903,
+      "forks": 9824,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "langchain-ai/langchain": {
-      "stars": 143535,
-      "forks": 23917,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 143578,
+      "forks": 23923,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "microsoft/generative-ai-for-beginners": {
-      "stars": 116688,
-      "forks": 61682,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 116812,
+      "forks": 61742,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "nexu-io/open-design": {
-      "stars": 84081,
-      "forks": 9780,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 84228,
+      "forks": 9807,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "asgeirtj/system_prompts_leaks": {
-      "stars": 62431,
-      "forks": 10248,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 62474,
+      "forks": 10264,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "rohitg00/ai-engineering-from-scratch": {
-      "stars": 46065,
-      "forks": 7959,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 46122,
+      "forks": 7980,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "langchain-ai/langgraph": {
-      "stars": 39019,
-      "forks": 6568,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 39069,
+      "forks": 6578,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "lyogavin/airllm": {
-      "stars": 29354,
-      "forks": 3141,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 29660,
+      "forks": 3169,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "NirDiamant/RAG_Techniques": {
-      "stars": 28961,
-      "forks": 3527,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 28970,
+      "forks": 3529,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "yamadashy/repomix": {
-      "stars": 27665,
-      "forks": 1476,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 27685,
+      "forks": 1478,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "DeusData/codebase-memory-mcp": {
-      "stars": 37683,
-      "forks": 2999,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 37870,
+      "forks": 3019,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "PrefectHQ/fastmcp": {
-      "stars": 27089,
-      "forks": 2225,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 27096,
+      "forks": 2229,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "microsoft/mcp-for-beginners": {
-      "stars": 16931,
-      "forks": 5512,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 16935,
+      "forks": 5521,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "CoplayDev/unity-mcp": {
-      "stars": 13186,
-      "forks": 1394,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 13209,
+      "forks": 1400,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "mcp-use/mcp-use": {
-      "stars": 10455,
-      "forks": 1397,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 10454,
+      "forks": 1406,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "firecrawl/firecrawl-mcp-server": {
-      "stars": 7146,
-      "forks": 834,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 7157,
+      "forks": 843,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "getsentry/XcodeBuildMCP": {
-      "stars": 6199,
-      "forks": 302,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 6201,
+      "forks": 311,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "MinishLab/semble": {
-      "stars": 5831,
-      "forks": 246,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 5837,
+      "forks": 254,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "21st-dev/magic-mcp": {
-      "stars": 5604,
-      "forks": 417,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 5612,
+      "forks": 422,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "langgenius/dify": {
-      "stars": 151529,
-      "forks": 23921,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 151610,
+      "forks": 23936,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "open-webui/open-webui": {
-      "stars": 148012,
-      "forks": 21543,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 148087,
+      "forks": 21548,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "Shubhamsaboo/awesome-llm-apps": {
-      "stars": 130955,
-      "forks": 19316,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 131125,
+      "forks": 19333,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "Graphify-Labs/graphify": {
-      "stars": 103215,
-      "forks": 10025,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 103567,
+      "forks": 10064,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "thedotmack/claude-mem": {
-      "stars": 89795,
-      "forks": 7818,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 89886,
+      "forks": 7827,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "infiniflow/ragflow": {
-      "stars": 86950,
-      "forks": 10210,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 86989,
+      "forks": 10219,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "datawhalechina/hello-agents": {
-      "stars": 71246,
-      "forks": 8874,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 71381,
+      "forks": 8893,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "headroomlabs-ai/headroom": {
-      "stars": 65140,
-      "forks": 4953,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 65253,
+      "forks": 4965,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "Mintplex-Labs/anything-llm": {
-      "stars": 64413,
-      "forks": 7076,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 64436,
+      "forks": 7084,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "openai/openai-agents-python": {
-      "stars": 28424,
-      "forks": 4449,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 28453,
+      "forks": 4455,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "microsoft/autogen": {
-      "stars": 60259,
-      "forks": 9083,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 60279,
+      "forks": 9081,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "crewAIInc/crewAI": {
-      "stars": 56688,
-      "forks": 8084,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 56712,
+      "forks": 8085,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "run-llama/llama_index": {
-      "stars": 51415,
-      "forks": 7880,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 51436,
+      "forks": 7883,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "modelcontextprotocol/servers": {
-      "stars": 89261,
-      "forks": 11393,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 89295,
+      "forks": 11394,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "browser-use/browser-use": {
-      "stars": 108036,
-      "forks": 11872,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 108107,
+      "forks": 11880,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "OpenHands/OpenHands": {
-      "stars": 83247,
-      "forks": 10735,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 83310,
+      "forks": 10746,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     },
     "e2b-dev/awesome-ai-agents": {
-      "stars": 29281,
-      "forks": 3280,
-      "capturedAt": "2026-08-06T09:26:49.781Z"
+      "stars": 29288,
+      "forks": 3284,
+      "capturedAt": "2026-08-07T03:01:54.163Z"
     }
   }
 }
